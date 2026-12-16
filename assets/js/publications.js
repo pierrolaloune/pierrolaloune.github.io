@@ -42,7 +42,8 @@ window.PUBLICATIONS = [
     behind: "https://communities.springernature.com/posts/guppies-pikes-and-sturgeons-why-the-fishes-we-use-are-rarely-ordinary?channel_id=behind-the-paper",
     press: [
       { label: "CNRS press release", label_fr: "Communiqué de presse CNRS", url: "https://www.occitanie-ouest.cnrs.fr/fr/cnrsinfo/la-selection-humaine-menace-les-poissons-deau-douce-les-plus-originaux" },
-      { label: "CRBE press release", label_fr: "Communiqué de presse CRBE", url: "https://crbe.cnrs.fr/la-selection-humaine-menace-les-poissons-deau-douce-les-plus-originaux/" }
+      { label: "CRBE press release", label_fr: "Communiqué de presse CRBE", url: "https://crbe.cnrs.fr/la-selection-humaine-menace-les-poissons-deau-douce-les-plus-originaux/" },
+      { label: "The Conversation (FR)", label_fr: "Article The Conversation", url: "https://theconversation.com/comment-les-activites-humaines-peuvent-reduire-la-diversite-de-formes-des-poissons-deau-douce-298034" }
     ],
     image: "/images/pub_bouchet2026.webp",
     imageAlt: "Freshwater fishes used by humans: fish markets and an aquarium",
